@@ -17,6 +17,13 @@ Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source Jav
 
 ### My packages
 
+**[photo-ready](https://github.com/Md-Nrahman/photo-ready)**: for websites where people upload photos from their phone. It takes any photo and gives you a small, upright file that is ready to upload. [Try the demo](https://md-nrahman.github.io/photo-ready/demo/).
+
+- Opens iPhone photos (HEIC), also in browsers that can't
+- Removes the location and camera details
+- Keeps the file below the size you choose
+- Tested in Chrome, Firefox and WebKit, the engine of Safari
+
 **[img-to-blob-with-view](https://github.com/Md-Nrahman/img-to-blob-with-view)**: for websites where people upload images, such as a profile photo or product picture. It takes an image that was picked, dropped or pasted, gives you a `Blob` that is ready to upload, and shows a preview.
 
 - Checks the real content, so a text file renamed to `photo.png` or a damaged image is refused
