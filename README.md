@@ -10,10 +10,11 @@ Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source Jav
 - **music-metadata**: files can be overwritten on Windows with the affected Node.js versions ([#3160](https://github.com/Borewit/music-metadata/pull/3160))
 - **jimp**: boxes with an `aspectRatio` keep their shape when space is tight ([#1614](https://github.com/jimp-dev/jimp/pull/1614))
 - **jimp**: children that don't fit are no longer cut off at the start with `space-around` and `space-evenly` ([#1612](https://github.com/jimp-dev/jimp/pull/1612))
+- **css-color**: relative colors with a missing component (`none`) and their hex output are now correct ([#189](https://github.com/asamuzaK/cssColor/pull/189))
 
 ### In review
 
-[node-ical](https://github.com/jens-maus/node-ical/pull/636), [css-color](https://github.com/asamuzaK/cssColor/pull/189), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [Chart.js](https://github.com/chartjs/Chart.js/pull/12739), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
+[node-ical](https://github.com/jens-maus/node-ical/pull/636), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [Chart.js](https://github.com/chartjs/Chart.js/pull/12739), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
 
 ### My packages
 
@@ -32,3 +33,5 @@ Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source Jav
 - No dependencies, works with React or plain JavaScript, TypeScript types included
 
 **[why-deprecated](https://github.com/Md-Nrahman/why-deprecated)**: for anyone who sees `npm warn deprecated` and doesn't know where it comes from. Run `npx why-deprecated` in a project to see which of your dependencies brings in each deprecated package, and which upgrade really removes it. Works with npm, pnpm and Yarn.
+
+**[tzproof](https://github.com/Md-Nrahman/tzproof)**: for developers whose tests pass on their computer but fail somewhere else or on another day. Put `npx tzproof` in front of your test command to run your tests in other time zones and on dates such as February 29 or the day the clocks change. Works with Jest, Vitest, Mocha and Node's test runner.
