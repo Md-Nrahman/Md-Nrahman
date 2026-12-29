@@ -15,10 +15,11 @@ Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source Jav
 - **meriyah**: an `async()` call in a default value is no longer read as a list of parameters ([#871](https://github.com/meriyah/meriyah/pull/871))
 - **meriyah**: a repeated `__proto__` key is accepted in the pattern of a `for` loop ([#876](https://github.com/meriyah/meriyah/pull/876))
 - **node-ical**: recurring events without a time zone use the time zone of the computer ([#636](https://github.com/jens-maus/node-ical/pull/636))
+- **trading-signals**: the ZigZag indicator measures a price change against the last high or low, as its definition says ([#1605](https://github.com/bennycode/trading-signals/pull/1605))
 
 ### In review
 
-[Chart.js](https://github.com/chartjs/Chart.js/pull/12739), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467), [ccxt](https://github.com/ccxt/ccxt/pull/31750), [XChange](https://github.com/knowm/XChange/pull/5474), [ta4j](https://github.com/ta4j/ta4j/pull/1866), [trading-signals](https://github.com/bennycode/trading-signals/pull/1605), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
+[Chart.js](https://github.com/chartjs/Chart.js/pull/12739), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467), [ccxt](https://github.com/ccxt/ccxt/pull/31750), [XChange](https://github.com/knowm/XChange/pull/5474), [ta4j](https://github.com/ta4j/ta4j/pull/1866), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
 
 ### My packages
 
