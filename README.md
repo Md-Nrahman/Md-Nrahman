@@ -11,10 +11,14 @@ Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source Jav
 - **jimp**: boxes with an `aspectRatio` keep their shape when space is tight ([#1614](https://github.com/jimp-dev/jimp/pull/1614))
 - **jimp**: children that don't fit are no longer cut off at the start with `space-around` and `space-evenly` ([#1612](https://github.com/jimp-dev/jimp/pull/1612))
 - **css-color**: relative colors with a missing component (`none`) and their hex output are now correct ([#189](https://github.com/asamuzaK/cssColor/pull/189))
+- **dom-selector**: `:has()` finds every element when several share the same ID ([#405](https://github.com/asamuzaK/domSelector/pull/405))
+- **meriyah**: an `async()` call in a default value is no longer read as a list of parameters ([#871](https://github.com/meriyah/meriyah/pull/871))
+- **meriyah**: a repeated `__proto__` key is accepted in the pattern of a `for` loop ([#876](https://github.com/meriyah/meriyah/pull/876))
+- **node-ical**: recurring events without a time zone use the time zone of the computer ([#636](https://github.com/jens-maus/node-ical/pull/636))
 
 ### In review
 
-[node-ical](https://github.com/jens-maus/node-ical/pull/636), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [Chart.js](https://github.com/chartjs/Chart.js/pull/12739), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
+[Chart.js](https://github.com/chartjs/Chart.js/pull/12739), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467), [ccxt](https://github.com/ccxt/ccxt/pull/31750), [XChange](https://github.com/knowm/XChange/pull/5474), [ta4j](https://github.com/ta4j/ta4j/pull/1866), [trading-signals](https://github.com/bennycode/trading-signals/pull/1605), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
 
 ### My packages
 
