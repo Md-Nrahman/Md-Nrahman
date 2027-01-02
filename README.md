@@ -1,10 +1,13 @@
 # Md Naimur Rahman
 
-Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source JavaScript libraries.
+Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source JavaScript and Java libraries.
 
 ### Merged fixes
 
 - **Chart.js**: every bar gets its rounded corners back when a stacked bar chart is switched to unstacked ([#12739](https://github.com/chartjs/Chart.js/pull/12739))
+- **MapLibre React Native**: on Android, the compass no longer keeps running in the background when the map tracks your location ([#1779](https://github.com/maplibre/maplibre-react-native/pull/1779))
+- **htmlparser2**: an open `<p>` is closed when the next table cell or row starts ([#2628](https://github.com/fb55/htmlparser2/pull/2628))
+- **ta4j**: the Intraday Intensity Index multiplies by volume instead of dividing by it ([#1866](https://github.com/ta4j/ta4j/pull/1866))
 - **react-hook-form**: nested field arrays no longer bring back old values after `setValue` ([#14215](https://github.com/react-hook-form/react-hook-form/pull/14215))
 - **react-i18next**: `Trans` shows the right text when one tag name ends with another ([#1959](https://github.com/i18next/react-i18next/pull/1959), released in v18.0.5)
 - **music-metadata**: correct sample rate for ALAC and FLAC above 65535 Hz ([#3159](https://github.com/Borewit/music-metadata/pull/3159))
@@ -20,7 +23,7 @@ Frontend developer (React) from Dhaka, Bangladesh. I fix bugs in open source Jav
 
 ### In review
 
-[Chart.js](https://github.com/chartjs/Chart.js/pull/12740), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467), [ccxt](https://github.com/ccxt/ccxt/pull/31750), [XChange](https://github.com/knowm/XChange/pull/5474), [ta4j](https://github.com/ta4j/ta4j/pull/1866), [htmlparser2](https://github.com/fb55/htmlparser2/pull/2628) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
+[Chart.js](https://github.com/chartjs/Chart.js/pull/12740), [Recharts](https://github.com/recharts/recharts/pull/8743), [TanStack Table](https://github.com/TanStack/table/pull/6736), [MapLibre GL JS](https://github.com/maplibre/maplibre-gl-js/pull/9467), [ccxt](https://github.com/ccxt/ccxt/pull/31750), [XChange](https://github.com/knowm/XChange/pull/5474) and [more](https://github.com/pulls?q=is%3Apr+author%3AMd-Nrahman+is%3Aopen)
 
 ### My packages
 
